@@ -155,7 +155,7 @@ describe('wireSkills', () => {
     await wireSkills(cwd);
 
     const skillsAddCalls = mockNpx.mock.calls.filter(
-      (call) => call[0][0] === 'skills' && call[0][1] === 'add',
+      (call) => call[0][0] === SKILLS_CLI && call[0][1] === 'add',
     );
     expect(skillsAddCalls).toHaveLength(1);
     expect(skillsAddCalls[0][0][2]).toBe(firstSkillDir);
